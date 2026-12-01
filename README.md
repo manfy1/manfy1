@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi, I'm a Developer 👋
 
-<!--
-**manfy1/manfy1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in software development, web development, and building practical projects.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Interested in software development and web technologies
+- 🌱 Continuously learning and improving my programming skills
+- 🚀 Building projects and expanding my knowledge
+
+Skills & Technologies
+
+- Programming Languages: Python, C#
+- Web Development: HTML, CSS, JavaScript
+- CMS: WordPress
+- Tools: Git, GitHub
+
+Goals
+
+- Build real-world projects
+- Improve my software development skills
+- Explore Artificial Intelligence
+- Build a professional portfolio
+
+---
+
+Learning, building, and improving every day.
